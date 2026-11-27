@@ -54,4 +54,4 @@ Gambar di `public/images/` hasil generate dari dokumen "Prompt Generate Gambar: 
 Piramida aroma parfum selain Minggu Pagi memakai ulang foto bahan dari suasana dan notes (atur di `noteImages`, `src/content/catalog.ts`). Setelah mengganti gambar, hapus folder `.next` supaya cache gambar lama tidak terpakai.
 
 ## Deploy
-URL di `src/content/site.ts` (`site.url`) diisi `https://tema16.allfilldev.com`. Ganti kalau subdomainnya berbeda.
+URL di `src/content/site.ts` (`site.url`) diisi `https://tema17.allfilldev.com`. Ganti kalau subdomainnya berbeda.

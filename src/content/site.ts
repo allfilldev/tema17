@@ -1,7 +1,7 @@
 export const site = {
   name: 'Kirana',
   legalName: 'Kirana Parfum Indonesia',
-  url: 'https://tema16.allfilldev.com',
+  url: 'https://tema17.allfilldev.com',
   description:
     'Kirana, extrait de parfum yang lahir di Indonesia. Diracik dari minyak wangi pilihan dan diisi satu per satu di studio kami di Semarang. Pesan lewat WhatsApp.',
   announcement: 'GRATIS VIAL 2 ML DAN BUNGKUS KADO UNTUK SETIAP BOTOL',
