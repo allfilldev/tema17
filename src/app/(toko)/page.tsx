@@ -23,7 +23,7 @@ export default function HomePage() {
         <p className="mx-auto max-w-[620px] text-[15px] text-muted">
           Setiap extrait de parfum kami diracik dari minyak wangi pilihan dengan konsentrasi tinggi, supaya wanginya bertahan seharian. Semuanya diisi satu per satu di studio kami di Semarang.
         </p>
-        <dl className="mt-14 grid border-t border-line sm:mt-16 sm:grid-cols-3">
+        <dl data-reveal-stagger="" className="mt-14 grid border-t border-line sm:mt-16 sm:grid-cols-3">
           {stats.map((s, k) => (
             <div key={s.label} className={k === 1 ? 'border-line py-6 sm:border-x sm:px-4 sm:pt-7 sm:pb-0 max-sm:border-y' : 'py-6 sm:px-4 sm:pt-7 sm:pb-0'}>
               <dt className="sr-only">{s.label}</dt>
@@ -42,7 +42,7 @@ export default function HomePage() {
           </div>
           <div className="flex flex-col justify-center bg-soft px-6 py-12 sm:px-12 lg:px-16 lg:py-18">
             <p className="lbl mb-4">Aroma andalan</p>
-            <h2 className="serif mb-1 text-[40px] sm:text-[48px]">{signature.name}</h2>
+            <h2 data-reveal="" className="serif mb-1 text-[40px] sm:text-[48px]">{signature.name}</h2>
             <p className="mb-5.5 text-[13px] tracking-[0.14em] text-muted">EXTRAIT DE PARFUM · UNISEX</p>
             <p className="mb-7 text-[15px] text-body">Seperti cucian yang dijemur di bawah matahari pagi. Segar, bersih, dan menenangkan, aroma yang paling sering dibeli ulang pelanggan kami.</p>
             <dl className="mb-7.5 border-t border-line-2">
@@ -69,7 +69,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-[linear-gradient(to_top_right,rgba(10,14,30,0.6)_0%,rgba(10,14,30,0.1)_55%,rgba(10,14,30,0)_80%)]" />
         <div className="absolute right-6 bottom-14 left-6 max-w-[560px] text-white sm:right-auto sm:bottom-16 sm:left-14">
           <p className="mb-3.5 text-[11px] font-medium tracking-[0.24em]">KOLEKSI TROPIS 2027</p>
-          <h2 className="serif mb-4 text-[36px] leading-[1.1] sm:text-[52px]">Garam laut, angin sore, dan kulit yang hangat matahari.</h2>
+          <h2 data-reveal="" className="serif mb-4 text-[36px] leading-[1.1] sm:text-[52px]">Garam laut, angin sore, dan kulit yang hangat matahari.</h2>
           <p className="mb-6.5 text-[15px] text-[#e4e7ea]">Lima aroma yang terinspirasi pulau-pulau di timur Indonesia.</p>
           <Link href="/koleksi?koleksi=tropis" className="link-u text-white">Jelajahi Koleksi Tropis</Link>
         </div>
@@ -80,10 +80,10 @@ export default function HomePage() {
         <div className="mb-9 flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="lbl mb-3.5">Dari bahan ke botol</p>
-            <h2 className="serif text-[32px] sm:text-[40px]">Setiap botol melewati empat tahap.</h2>
+            <h2 data-reveal="" className="serif text-[32px] sm:text-[40px]">Setiap botol melewati empat tahap.</h2>
           </div>
         </div>
-        <ol className="no-scrollbar -mx-[var(--gutter)] flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible lg:px-0">
+        <ol data-reveal-stagger="" className="no-scrollbar -mx-[var(--gutter)] flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--gutter)] lg:mx-0 lg:grid lg:grid-cols-4 lg:gap-5 lg:overflow-visible lg:px-0">
           {processSteps.map((s) => (
             <li key={s.n} className="w-[72vw] max-w-[320px] shrink-0 snap-start lg:w-auto lg:max-w-none">
               <div className="relative aspect-[3/4] overflow-hidden bg-photo">
@@ -101,9 +101,9 @@ export default function HomePage() {
       <section className="container-page pt-24 sm:pt-32">
         <div className="mb-8">
           <p className="lbl mb-3.5">Pilih menurut suasana</p>
-          <h2 className="serif text-[32px] sm:text-[40px]">Setiap wangi punya cerita.</h2>
+          <h2 data-reveal="" className="serif text-[32px] sm:text-[40px]">Setiap wangi punya cerita.</h2>
         </div>
-        <div className="grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
+        <div data-reveal-stagger="" className="grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
           {moods.map((m) => (
             <Link key={m.id} href={`/koleksi?suasana=${m.id}`} className="lift group block">
               <div className="relative aspect-square overflow-hidden bg-photo">
@@ -145,7 +145,7 @@ export default function HomePage() {
         <div className="grid md:grid-cols-2">
           <div className="px-[var(--gutter)] py-16 sm:py-24 md:pr-16 md:pl-[max(var(--gutter),calc((100vw-80rem)/2+var(--gutter)))]">
             <p className="mb-4 text-[11px] font-medium tracking-[0.22em] text-navy-soft">DISCOVERY SET</p>
-            <h2 className="serif mb-4.5 text-[34px] sm:text-[44px]">Belum yakin? Kenali enam aroma kami dulu.</h2>
+            <h2 data-reveal="" className="serif mb-4.5 text-[34px] sm:text-[44px]">Belum yakin? Kenali enam aroma kami dulu.</h2>
             <p className="mb-8 max-w-[460px] text-[15px] text-navy-mist">Enam vial 2 ml dalam satu kotak. Rp149.000 kembali sebagai potongan saat kamu membeli botol 50 ml pertamamu.</p>
             <Link href="/produk/discovery-set" className="btn bg-white text-navy hover:bg-white/85">Pesan discovery set · Rp149.000</Link>
           </div>
@@ -158,8 +158,8 @@ export default function HomePage() {
       {/* Ulasan */}
       <section className="container-page pt-24 text-center sm:pt-32">
         <p className="lbl mb-3.5">Kata mereka</p>
-        <h2 className="serif mb-10 text-[32px] sm:text-[40px]">Dipakai setiap hari oleh pelanggan kami.</h2>
-        <div className="grid gap-5 text-left md:grid-cols-3">
+        <h2 data-reveal="" className="serif mb-10 text-[32px] sm:text-[40px]">Dipakai setiap hari oleh pelanggan kami.</h2>
+        <div data-reveal-stagger="" className="grid gap-5 text-left md:grid-cols-3">
           {homeReviews.map((r) => (
             <figure key={r.name} className="flex flex-col justify-between gap-7 border border-line p-7 sm:p-8">
               <blockquote>
@@ -179,9 +179,9 @@ export default function HomePage() {
       <section id="layanan" className="container-page pt-24 pb-24 sm:pt-32 sm:pb-32">
         <div className="mb-10 text-center">
           <p className="lbl mb-3.5">Layanan Kirana</p>
-          <h2 className="serif text-[32px] sm:text-[40px]">Sentuhan kecil yang membuatnya istimewa.</h2>
+          <h2 data-reveal="" className="serif text-[32px] sm:text-[40px]">Sentuhan kecil yang membuatnya istimewa.</h2>
         </div>
-        <div className="grid gap-10 md:grid-cols-3 md:gap-5">
+        <div data-reveal-stagger="" className="grid gap-10 md:grid-cols-3 md:gap-5">
           {services.map((v) => (
             <div key={v.title} className="text-center">
               <div className="relative aspect-[4/3] overflow-hidden bg-photo">
@@ -192,7 +192,7 @@ export default function HomePage() {
             </div>
           ))}
         </div>
-        <ul className="mt-16 flex flex-wrap justify-center gap-x-7 gap-y-2 border-t border-line pt-8 text-xs tracking-[0.08em] text-muted sm:mt-18">
+        <ul data-reveal-stagger="" className="mt-16 flex flex-wrap justify-center gap-x-7 gap-y-2 border-t border-line pt-8 text-xs tracking-[0.08em] text-muted sm:mt-18">
           {trust.map((t) => <li key={t}>{t}</li>)}
         </ul>
       </section>
@@ -201,8 +201,8 @@ export default function HomePage() {
       <section id="faq" className="container-page grid items-start gap-14 pb-24 sm:pb-32 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
         <div id="cara-pesan" className="bg-soft px-6 py-10 sm:px-11 sm:py-12">
           <p className="lbl mb-3.5">Cara pesan</p>
-          <h2 className="serif mb-6 text-[30px] sm:text-[36px]">Empat langkah, lewat WhatsApp.</h2>
-          <ol className="mb-7.5 border-t border-line-2">
+          <h2 data-reveal="" className="serif mb-6 text-[30px] sm:text-[36px]">Empat langkah, lewat WhatsApp.</h2>
+          <ol data-reveal-stagger="" className="mb-7.5 border-t border-line-2">
             {orderSteps.map((s, k) => (
               <li key={s} className="grid grid-cols-[44px_1fr] gap-3 border-b border-line-2 py-3.5">
                 <span className="text-xs leading-[2] tracking-[0.2em] text-navy">0{k + 1}</span>
@@ -214,7 +214,7 @@ export default function HomePage() {
         </div>
         <div>
           <p className="lbl mb-3.5">Pertanyaan umum</p>
-          <h2 className="serif mb-4 text-[30px] sm:text-[36px]">Sebelum kamu memilih.</h2>
+          <h2 data-reveal="" className="serif mb-4 text-[30px] sm:text-[36px]">Sebelum kamu memilih.</h2>
           <Faq />
         </div>
       </section>

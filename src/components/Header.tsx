@@ -86,7 +86,7 @@ export function Header() {
               <Link href="/tas" aria-label={cartLabel} className="relative inline-flex size-10 items-center justify-center">
                 <Icon name="bag" size={19} />
                 {ready && count > 0 && (
-                  <span className="absolute top-1 right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-navy px-1 text-[10px] font-semibold text-white">{count}</span>
+                  <span key={count} className="cart-bump absolute top-1 right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-navy px-1 text-[10px] font-semibold text-white">{count}</span>
                 )}
               </Link>
             </div>

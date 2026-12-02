@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { ProductCard } from '@/components/ProductCard';
@@ -42,12 +43,12 @@ export function HeroCarousel() {
           aria-hidden={k !== i}
           className={cn('absolute inset-0 transition-opacity duration-1000 ease-out', k === i ? 'opacity-100' : 'pointer-events-none opacity-0')}
         >
-          <Image src={s.image} alt="" fill priority={k === 0} sizes="100vw" className="object-cover object-[70%_50%] sm:object-center" />
+          <Image src={s.image} alt="" fill priority={k === 0} sizes="100vw" className={cn('object-cover object-[70%_50%] sm:object-center', k === i && 'hero-zoom')} />
           <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(10,14,30,0.62)_0%,rgba(10,14,30,0.18)_45%,rgba(10,14,30,0)_70%)] sm:bg-[linear-gradient(to_top_right,rgba(10,14,30,0.55)_0%,rgba(10,14,30,0.12)_50%,rgba(10,14,30,0)_75%)]" />
           <div className="container-page absolute inset-x-0 bottom-16 text-white sm:bottom-[72px]">
-            <p className="mb-4 text-[11px] font-medium tracking-[0.24em]">{s.label}</p>
-            <h2 className="serif mb-7 max-w-[640px] text-[40px] leading-[1.05] sm:text-[56px] lg:text-[68px]">{s.title}</h2>
-            <Link href={s.href} tabIndex={k === i ? 0 : -1} className="btn bg-white text-ink hover:bg-white/85">
+            <p className={cn('mb-4 text-[11px] font-medium tracking-[0.24em]', k === i && 'hero-in')}>{s.label}</p>
+            <h2 style={{ '--d': 1 } as CSSProperties} className={cn('serif mb-7 max-w-[640px] text-[40px] leading-[1.05] sm:text-[56px] lg:text-[68px]', k === i && 'hero-in')}>{s.title}</h2>
+            <Link href={s.href} tabIndex={k === i ? 0 : -1} style={{ '--d': 2 } as CSSProperties} className={cn('btn press bg-white text-ink hover:bg-white/85', k === i && 'hero-in')}>
               {s.cta}
             </Link>
           </div>
@@ -118,7 +119,8 @@ export function ProductTabs({ loved, fresh }: { loved: Product[]; fresh: Product
         </div>
         <Link href="/koleksi" className="link-u">Lihat semua parfum</Link>
       </div>
-      <div id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
+      {/* key per tab: kartu muncul ulang bergantian setiap ganti tab. */}
+      <div key={tab} data-reveal-stagger="" id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} className="grid grid-cols-2 gap-x-4 gap-y-8 lg:grid-cols-4">
         {list.map((p) => (
           <ProductCard key={p.slug} p={p} />
         ))}
